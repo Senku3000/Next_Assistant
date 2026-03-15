@@ -1,0 +1,26 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Google OAuth tokens & credentials
+token.json
+token_gmail_v1.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE & tools
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

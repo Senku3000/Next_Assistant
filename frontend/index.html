@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header-logo">
+                <div class="logo-icon">N</div>
+                <div>
+                    <h1>Nexa Assistant</h1>
+                    <span class="subtitle">AI-Powered Personal Assistant</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <div class="header-tools">
+                    <span class="tool-badge">Search</span>
+                    <span class="tool-badge">Calendar</span>
+                    <span class="tool-badge">Gmail</span>
+                </div>
+                <button class="help-btn" id="helpBtn" title="Help & Instructions">?</button>
+            </div>
+        </header>
+
+        <main class="chat-area" id="chatArea">
+            <div class="message assistant-message">
+                <div class="message-avatar">N</div>
+                <div class="message-content">
+                    <p>Hi! I'm <strong>Nexa</strong>, your personal AI assistant. I can help you with:</p>
+                    <ul>
+                        <li>Searching the web for information</li>
+                        <li>Checking and managing your Google Calendar</li>
+                        <li>Reading and sending emails via Gmail</li>
+                    </ul>
+                    <p>What can I help you with?</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="input-area">
+            <form id="chatForm" class="input-form">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Ask Nexa anything..."
+                    autocomplete="off"
+                    autofocus
+                >
+                <button type="submit" id="sendBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <!-- Help Overlay -->
+    <div class="help-overlay" id="helpOverlay">
+        <div class="help-modal">
+            <div class="help-header">
+                <h2>How to use Nexa</h2>
+                <button class="help-close" id="helpClose">&times;</button>
+            </div>
+            <div class="help-body">
+                <div class="help-section">
+                    <h3>Web Search</h3>
+                    <p>Ask any factual question — Nexa searches the web and verifies the answer using a chain-of-thought review process.</p>
+                    <div class="help-examples">
+                        <code>What was the closing price of Nifty50 today?</code>
+                        <code>Latest news on AI developments</code>
+                        <code>Who won the cricket match yesterday?</code>
+                    </div>
+                </div>
+                <div class="help-section">
+                    <h3>Google Calendar</h3>
+                    <p>View upcoming events or create new ones using natural language.</p>
+                    <div class="help-examples">
+                        <code>Check my calendar</code>
+                        <code>Add a meeting with Raj tomorrow at 3pm</code>
+                        <code>Schedule a dentist appointment on Friday at 10am</code>
+                    </div>
+                </div>
+                <div class="help-section">
+                    <h3>Gmail</h3>
+                    <p>Read your inbox or send emails conversationally.</p>
+                    <div class="help-examples">
+                        <code>Check my email</code>
+                        <code>Send an email to alice@example.com about the project update</code>
+                    </div>
+                </div>
+                <div class="help-section">
+                    <h3>Understanding Responses</h3>
+                    <p>Look for these indicators on assistant messages:</p>
+                    <ul>
+                        <li><strong>Thinking steps</strong> — Dimmed text showing the reasoning process (click to expand)</li>
+                        <li><strong>ℹ icon</strong> — Click to see which tools were used to generate the response</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
